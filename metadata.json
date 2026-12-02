@@ -1,0 +1,6 @@
+{
+  "name": "SurveySeal PQ",
+  "description": "Post-quantum confidential verification platform for cadastral land-survey records, deterministic validation, and authorised integrity attestation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
