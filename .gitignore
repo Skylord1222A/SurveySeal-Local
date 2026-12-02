@@ -1,0 +1,71 @@
+# =============================================================================
+# SurveySeal — root publication-safety ignore rules
+# Patterns without a leading slash apply at every directory level.
+# =============================================================================
+
+# --- Dependencies ------------------------------------------------------------
+node_modules/
+
+# --- Build outputs and generated files ---------------------------------------
+dist/
+build/
+coverage/
+.vite/
+.cache/
+*.tsbuildinfo
+*.log
+npm-debug.log*
+
+# --- Environment files (allow the example template) --------------------------
+.env
+.env.*
+!.env.example
+
+# --- Secret directories and known local secret files ------------------------
+.qore-secrets/
+kem-key-backup.json
+niyiq.txt
+
+# --- Private keys, seed phrases, mnemonics, wallet backups -------------------
+*.pem
+*.key
+*.ppk
+*.p12
+*.pfx
+*.keystore
+*.seed
+*.mnemonic
+*.wallet
+id_rsa*
+id_ed25519*
+id_ecdsa*
+id_dsa*
+*private*key*
+*mnemonic*
+*seed-phrase*
+*wallet*backup*
+
+# --- Signed transaction artifacts -------------------------------------------
+kem-tx-signed.json
+*tx-signed*.json
+
+# --- Local transaction and simulation artifacts ------------------------------
+kem-tx-unsigned.json
+kem-simulation.json
+register-kem-message.json
+*tx-unsigned*.json
+*simulation*.json
+
+# --- OS-generated files ------------------------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+Desktop.ini
+
+# --- Editor-generated files --------------------------------------------------
+.vscode/
+.idea/
+*.iml
+*.swp
+*.swo
+*~

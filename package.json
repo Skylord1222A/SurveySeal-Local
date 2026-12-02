@@ -1,0 +1,23 @@
+{
+  "name": "surveyseal-local",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "kem:build": "node build-kem-tx.mjs",
+    "kem:sign": "node sign-kem-tx.mjs",
+    "kem:simulate": "node simulate-kem-tx.mjs",
+    "kem:verify": "node verify-kem.mjs",
+    "kem:broadcast": "node broadcast-kem-tx.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@cosmjs/proto-signing": "^0.39.0",
+    "@qorechain/qoreseal": "^0.1.0",
+    "cosmjs-types": "^0.11.0"
+  }
+}
