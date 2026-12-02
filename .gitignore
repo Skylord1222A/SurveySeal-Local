@@ -17,8 +17,7 @@ coverage/
 npm-debug.log*
 
 # --- Environment files (allow the example template) --------------------------
-.env
-.env.*
+.env*
 !.env.example
 
 # --- Secret directories and known local secret files ------------------------

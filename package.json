@@ -1,23 +1,51 @@
 {
   "name": "surveyseal-local",
+  "private": true,
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
+  "type": "module",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "kem:build": "node build-kem-tx.mjs",
     "kem:sign": "node sign-kem-tx.mjs",
     "kem:simulate": "node simulate-kem-tx.mjs",
     "kem:verify": "node verify-kem.mjs",
-    "kem:broadcast": "node broadcast-kem-tx.mjs"
+    "kem:broadcast": "node broadcast-kem-tx.mjs",
+    "dev": "vite --port=3000 --host=0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview",
+    "clean": "rm -rf dist server.js",
+    "lint": "tsc --noEmit"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "type": "commonjs",
   "dependencies": {
     "@cosmjs/proto-signing": "^0.39.0",
+    "@google/genai": "^2.4.0",
     "@qorechain/qoreseal": "^0.1.0",
-    "cosmjs-types": "^0.11.0"
+    "@tailwindcss/vite": "^4.3.3",
+    "@vitejs/plugin-react": "^6.1.1",
+    "cosmjs-types": "^0.11.0",
+    "dotenv": "^17.2.3",
+    "express": "^4.21.2",
+    "lucide-react": "^0.546.0",
+    "motion": "^12.23.24",
+    "pdfjs-dist": "4.10.38",
+    "react": "^19.0.1",
+    "react-dom": "^19.0.1",
+    "vite": "^8.3.0"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/node": "^22.14.0",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "autoprefixer": "^10.4.21",
+    "esbuild": "^0.25.0",
+    "tailwindcss": "^4.3.3",
+    "tsx": "^4.21.0",
+    "typescript": "^7.0.2"
   }
 }
